@@ -9,4 +9,8 @@ Commandes du jeu:
  Haut
  Bas
  M Changer la map
+ P Afficher/Cacher les coordonnés
+ I Intéragir avec un PNJ
+ Espace Sauter
+ Click Gauche Casser bloc
  
